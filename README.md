@@ -1,68 +1,109 @@
-<img width="250" align="right" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnYzNGdncDFzeGxpdHhhaWd4ZXZmN3lpN3I2NGx4ZHFmcmpzYnN5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JWuBH9rCO2uZuHBFpm/giphy.gif" alt="Data GIF">
-
-<h3 align="center">
-  Welcome to Omar Ahmed's GitHub!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
-<p align="center">
+<div align="center">
+  <!-- Custom Profile Banner -->
+  <img src="profile-banner.svg" alt="Omar Ahmed Banner" width="100%">
+  
+  <br><br>
+  
+  <!-- Typing Effect -->
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Analyst%20%26%20ML%20Engineer;Turning%20Data%20Into%20Decisions;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=00b894&vCenter=true&size=22">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Analyst%20%26%20ML%20Engineer;Turning%20Data%20Into%20Decisions;Predictive%20Modelling%20%26%20Deep%20Learning;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=450&height=45&color=06B6D4&vCenter=true&size=22" alt="Typing SVG">
   </a>
-</p>
+
+  <!-- Social Badges -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/omarbadrdata/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    </a>
+    <a href="mailto:omar.work381@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    </a>
+  </p>
+</div>
 
 ---
 
-- 📊 I’m a data analyst and machine learning engineer with 4+ years of experience.
-- 🧠 I build predictive models, recommenders, dashboards, and clean datasets.
-- 💼 I’ve worked with companies in e-commerce and marketing to deliver data-driven solutions.
-- 📈 My favorite tools include Python, SQL, Excel, Power BI, and Scikit-learn.
-- 📬 You can reach me anytime at: **omar.work381@gmail.com**
+### 📖 About Me
 
----
-
-### 🌐 Connect with Me
-
-<a href="https://www.linkedin.com/in/omarbadrdata/" target="_blank">
-  <img src="https://img.shields.io/badge/-Omar%20Ahmed-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:omar.work381@gmail.com">
-  <img src="https://img.shields.io/badge/-omar.work381@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+- 📊 **Data Analyst & ML Engineer** with **4+ years of professional experience** turning complex datasets into strategic business decisions.
+- 🧠 **Machine Learning**: Specializing in engineering predictive pipelines, recommendation systems, and clustering models.
+- 💼 **Domain Expertise**: Collaborated closely with e-commerce and marketing companies to build automated dashboards, optimize funnels, and clean raw data.
+- 🚀 **Philosophy**: Believer in clean code, rigorous data validation, and clear data storytelling.
 
 ---
 
 ### 🛠 Tech Stack
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy)&nbsp;
-![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-05122A?style=flat&logo=scikitlearn)&nbsp;
-![Power BI](https://img.shields.io/badge/-Power%20BI-05122A?style=flat&logo=powerbi)&nbsp;
-![SQL](https://img.shields.io/badge/-SQL-05122A?style=flat&logo=postgresql)&nbsp;
-![Excel](https://img.shields.io/badge/-Excel-05122A?style=flat&logo=microsoft-excel&logoColor=217346)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![Jupyter](https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=Jupyter)&nbsp;
+<table width="100%">
+  <tr>
+    <td valign="top" width="33%">
+      <h4 align="center">💻 Languages</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"><br><br>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"><br><br>
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
+      </p>
+    </td>
+    <td valign="top" width="33%">
+      <h4 align="center">📊 Data &amp; ML</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"><br><br>
+        <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"><br><br>
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn">
+      </p>
+    </td>
+    <td valign="top" width="33%">
+      <h4 align="center">🛠 Tools &amp; BI</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"><br><br>
+        <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"><br><br>
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"><br><br>
+        <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔮 Predictive Analytics Model</h4>
+      <p>A machine learning system engineered to predict user conversion rates and customer churn based on historical e-commerce clickstream data.</p>
+      <code>Python</code> <code>Scikit-Learn</code> <code>Pandas</code> <code>SQL</code>
+      <br><br>
+      <a href="https://github.com/Omar-b381"><b>View Project →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📊 Business Intelligence Dashboard</h4>
+      <p>Interactive marketing funnel Power BI dashboard analyzing ROI and campaign efficiency, connected to SQL Server data warehouse.</p>
+      <code>SQL</code> <code>Power BI</code> <code>Excel</code>
+      <br><br>
+      <a href="https://github.com/Omar-b381"><b>View Project →</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Omar-b381&show_icons=true&theme=default" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-b381&layout=compact" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Omar-b381&show_icons=true&bg_color=090D16&title_color=06B6D4&text_color=94A3B8&icon_color=06B6D4&border_color=1E293B" width="48%" alt="Omar's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-b381&layout=compact&bg_color=090D16&title_color=06B6D4&text_color=94A3B8&icon_color=06B6D4&border_color=1E293B" width="48%" alt="Omar's Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Omar-b381&background=090D16&title=06B6D4&currStreakLabel=06B6D4&currStreakNum=FFFFFF&sideNums=E2E8F0&sideLabels=94A3B8&ring=06B6D4&fire=06B6D4&border=1E293B" alt="Omar's Streak Stats" />
 </p>
 
 ---
 
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Omar-b381&theme=default" />
-</p>
-
----
-
-<a href="https://komarev.com/ghpvc/?username=Omar-b381&style=for-the-badge">
-  <img src="https://komarev.com/ghpvc/?username=Omar-b381&style=for-the-badge">
-</a>
+<div align="center">
+  <!-- Profile Visitor Counter -->
+  <a href="https://komarev.com/ghpvc/?username=Omar-b381&color=06b6d4&style=flat-square">
+    <img src="https://komarev.com/ghpvc/?username=Omar-b381&color=06b6d4&style=flat-square" alt="Visitor Counter">
+  </a>
+</div>
