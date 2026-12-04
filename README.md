@@ -1,109 +1,137 @@
 <div align="center">
-  <!-- Custom Profile Banner -->
-  <img src="profile-banner.svg" alt="Omar Ahmed Banner" width="100%">
-  
-  <br><br>
-  
-  <!-- Typing Effect -->
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Analyst%20%26%20ML%20Engineer;Turning%20Data%20Into%20Decisions;Predictive%20Modelling%20%26%20Deep%20Learning;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=450&height=45&color=06B6D4&vCenter=true&size=22" alt="Typing SVG">
-  </a>
 
-  <!-- Social Badges -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/omarbadrdata/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:omar.work381@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-    </a>
-  </p>
+![Omar Badr — Automation](profile-banner.svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Rubik&size=26&duration=3000&pause=1000&color=FF6B2C&center=true&vCenter=true&width=650&lines=AI+Automation+Engineer;n8n+Workflows+%26+AI+Agents;Turning+Manual+Work+Into+Systems)](https://git.io/typing-svg)
+
+**ذكاء اصطناعي يشتغل عنك** — *AI that works for you.*
+
 </div>
 
 ---
 
-### 📖 About Me
+<table>
+<tr>
+<td width="60%" valign="middle">
 
-- 📊 **Data Analyst & ML Engineer** with **4+ years of professional experience** turning complex datasets into strategic business decisions.
-- 🧠 **Machine Learning**: Specializing in engineering predictive pipelines, recommendation systems, and clustering models.
-- 💼 **Domain Expertise**: Collaborated closely with e-commerce and marketing companies to build automated dashboards, optimize funnels, and clean raw data.
-- 🚀 **Philosophy**: Believer in clean code, rigorous data validation, and clear data storytelling.
+### ⚡ The automation loop
 
----
+Every system I build runs the same loop: a **trigger** fires, an **AI agent** decides, **tools** do the work, the customer gets a **reply**, everything is **logged**, and the system **reviews itself** every night — then gets better.
 
-### 🛠 Tech Stack
+The loop on the right is alive: the orange dot is a job travelling through the workflow, and each node lights up as it executes. That is not a metaphor — it is how my n8n workflows actually run.
 
-<table width="100%">
-  <tr>
-    <td valign="top" width="33%">
-      <h4 align="center">💻 Languages</h4>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"><br><br>
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"><br><br>
-        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
-      </p>
-    </td>
-    <td valign="top" width="33%">
-      <h4 align="center">📊 Data &amp; ML</h4>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"><br><br>
-        <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"><br><br>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn">
-      </p>
-    </td>
-    <td valign="top" width="33%">
-      <h4 align="center">🛠 Tools &amp; BI</h4>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"><br><br>
-        <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"><br><br>
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"><br><br>
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-      </p>
-    </td>
-  </tr>
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="automation-loop.svg" width="420" alt="Animated automation loop — nodes lighting up in sequence with an orange run dot travelling the ring"/>
+
+</td>
+</tr>
 </table>
 
----
+<div align="center">
 
-### 🚀 Featured Projects
+<img src="intro-3d.gif" width="300" alt="Omar Badr — Automation 3D intro: the ring, the orange dot, OMAR BADR / AUTOMATION"/>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔮 Predictive Analytics Model</h4>
-      <p>A machine learning system engineered to predict user conversion rates and customer churn based on historical e-commerce clickstream data.</p>
-      <code>Python</code> <code>Scikit-Learn</code> <code>Pandas</code> <code>SQL</code>
-      <br><br>
-      <a href="https://github.com/Omar-b381"><b>View Project →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📊 Business Intelligence Dashboard</h4>
-      <p>Interactive marketing funnel Power BI dashboard analyzing ROI and campaign efficiency, connected to SQL Server data warehouse.</p>
-      <code>SQL</code> <code>Power BI</code> <code>Excel</code>
-      <br><br>
-      <a href="https://github.com/Omar-b381"><b>View Project →</b></a>
-    </td>
-  </tr>
-</table>
+*My 3D intro — the ring, the run dot, the name. The same loop, in 3D.*
+
+</div>
 
 ---
 
-### 📊 GitHub Analytics
+## 👋 About Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Omar-b381&show_icons=true&bg_color=090D16&title_color=06B6D4&text_color=94A3B8&icon_color=06B6D4&border_color=1E293B" width="48%" alt="Omar's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-b381&layout=compact&bg_color=090D16&title_color=06B6D4&text_color=94A3B8&icon_color=06B6D4&border_color=1E293B" width="48%" alt="Omar's Top Languages" />
-</p>
+I'm **Omar Badr** — a Data Analyst, Machine Learning Engineer and Power BI Developer from Egypt who builds **AI automation that does the work**.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Omar-b381&background=090D16&title=06B6D4&currStreakLabel=06B6D4&currStreakNum=FFFFFF&sideNums=E2E8F0&sideLabels=94A3B8&ring=06B6D4&fire=06B6D4&border=1E293B" alt="Omar's Streak Stats" />
-</p>
+**Automation first.** I design AI sales agents and n8n systems that answer customers on Messenger, Instagram and WhatsApp, publish content on their own, and keep a human in the loop only where a human adds value. No invented results — every system below is live and running every day.
+
+**Then data.** Before automation, I spent years turning raw data into decisions: dashboards, ML models and scrapers. That work still ships — it just feeds the automation now.
+
+- 🔭 Currently building AI agents and automation systems for real businesses
+- 🌱 Learning: agentic workflows, voice agents, and better human-handoff design
+- 💬 Ask me about: n8n, AI sales agents, Power BI, Python, SQL
+- 📫 Reach me: **omar.work381@gmail.com** · [WhatsApp](https://wa.me/201220224039) · [LinkedIn](https://www.linkedin.com/in/omarbadrdata/)
+- 🌐 My site: **[omarbuilds.tech](https://omarbuilds.tech)**
+
+---
+
+## 🛠️ Tech Stack
+
+### Automation & AI
+![n8n](https://img.shields.io/badge/-n8n-10243E?style=flat-square&logo=n8n&logoColor=FF6B2C)
+![Groq](https://img.shields.io/badge/-Groq-10243E?style=flat-square&logoColor=FF6B2C)
+![Google Gemini](https://img.shields.io/badge/-Google_Gemini-10243E?style=flat-square&logo=googlegemini&logoColor=0E9594)
+![Supabase](https://img.shields.io/badge/-Supabase-10243E?style=flat-square&logo=supabase&logoColor=0E9594)
+![Telegram](https://img.shields.io/badge/-Telegram-10243E?style=flat-square&logo=telegram&logoColor=0E9594)
+![Google Sheets](https://img.shields.io/badge/-Google_Sheets-10243E?style=flat-square&logo=googlesheets&logoColor=0E9594)
+
+### Data & ML
+![Python](https://img.shields.io/badge/-Python-10243E?style=flat-square&logo=python&logoColor=FF6B2C)
+![SQL](https://img.shields.io/badge/-SQL-10243E?style=flat-square&logo=mysql&logoColor=0E9594)
+![Power BI](https://img.shields.io/badge/-Power_BI-10243E?style=flat-square&logo=powerbi&logoColor=FF6B2C)
+![Pandas](https://img.shields.io/badge/-Pandas-10243E?style=flat-square&logo=pandas&logoColor=0E9594)
+![Scikit-Learn](https://img.shields.io/badge/-Scikit_Learn-10243E?style=flat-square&logo=scikitlearn&logoColor=FF6B2C)
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 AI Automation Systems — live in production
+
+| System | What it does |
+|---|---|
+| **AI Sales Agent** — 59 nodes, 7 tools | Answers customers on Messenger & Instagram in Egyptian Arabic, with a Groq primary model and automatic fallback, human handoff, and a nightly review. [See it on my site →](https://omarbuilds.tech) |
+| **Mawasem WhatsApp Bot** — 58 nodes | WhatsApp agent for the Mawasem El Khairat honey brand: prices, products and orders from live Google Sheets, guardrails, human takeover, and a nightly self-review that proposes improvements. [See it on my site →](https://omarbuilds.tech) |
+| **Omar Auto Publisher** | Reads a Google Sheets schedule, gives a 10-minute approval window, then publishes to Facebook & Instagram and confirms on Telegram. It publishes my content every day. [See it on my site →](https://omarbuilds.tech) |
+
+### 📊 Data Projects
+
+| Project | What it does |
+|---|---|
+| **Adidas Sales Dashboard** | Power BI dashboard over 9,641 retailers and $90M in sales — by year, month, retailer, product and region. [See it on my site →](https://omarbuilds.tech) |
+| **RFM Customer Segmentation** | Customer segmentation in two versions — an interactive Power BI dashboard and a Python analysis. [See it on my site →](https://omarbuilds.tech) |
+| **Breast Cancer Prediction** | Machine-learning model for early detection — 98% accuracy. [See it on my site →](https://omarbuilds.tech) |
+| **Hindawi Books Analysis** | Analysis of 3,444 books from Hindawi Foundation — authors, categories and publishing years. [See it on my site →](https://omarbuilds.tech) |
+
+👉 **All projects, case studies and the blog:** [omarbuilds.tech](https://omarbuilds.tech)
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![Omar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Omar-b381&show_icons=true&theme=transparent&bg_color=10243E&title_color=FF6B2C&text_color=E6EDF3&icon_color=0E9594&border_color=0E9594)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-b381&layout=compact&bg_color=10243E&title_color=FF6B2C&text_color=E6EDF3&border_color=0E9594)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Omar-b381&background=10243E&ring=FF6B2C&fire=FF6B2C&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=0E9594&sideLabels=0E9594&dates=E6EDF3&border=0E9594)
+
+![Visitor Count](https://komarev.com/ghpvc/?username=Omar-b381&color=FF6B2C&style=flat-square)
+
+</div>
+
+---
+
+## 📬 Let's automate your work
+
+If your team answers the same messages every day, chases orders by hand, or publishes content manually — that is a process, and a process can be automated.
+
+**Book a 20-minute discovery call** and we'll look at your workflow together and see if it can be automated:
+
+<div align="center">
+
+[![Book a call](https://img.shields.io/badge/Book_a_20--min_Discovery_Call-FF6B2C?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/omar-work381/30min)
+[![Website](https://img.shields.io/badge/omarbuilds.tech-10243E?style=for-the-badge&logoColor=FF6B2C)](https://omarbuilds.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-10243E?style=for-the-badge&logo=linkedin&logoColor=0E9594)](https://www.linkedin.com/in/omarbadrdata/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-10243E?style=for-the-badge&logo=whatsapp&logoColor=0E9594)](https://wa.me/201220224039)
+
+Or just send **«أتمتة»** — anywhere you find me.
+
+</div>
 
 ---
 
 <div align="center">
-  <!-- Profile Visitor Counter -->
-  <a href="https://komarev.com/ghpvc/?username=Omar-b381&color=06b6d4&style=flat-square">
-    <img src="https://komarev.com/ghpvc/?username=Omar-b381&color=06b6d4&style=flat-square" alt="Visitor Counter">
-  </a>
+
+*Built with the automation loop — trigger, agent, tools, reply, log, review.* 🔁
+
 </div>
